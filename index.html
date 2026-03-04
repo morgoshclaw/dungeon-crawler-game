@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Dungeon Crawler - Roguelike Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚔️ Dungeon Crawler</h1>
+            <div class="game-info">
+                <span id="floor-display">Floor: 1</span>
+                <span id="health-display">❤️ HP: 100/100</span>
+                <span id="gold-display">💰 Gold: 0</span>
+            </div>
+        </header>
+        
+        <main>
+            <canvas id="game-canvas"></canvas>
+        </main>
+        
+        <div class="message-log">
+            <h3>Message Log</h3>
+            <div id="log-content"></div>
+        </div>
+        
+        <aside class="controls">
+            <h2>Controls</h2>
+            <div class="control-info">
+                <p>🎮 Arrow keys or WASD to move</p>
+                <p>🗡️ Bump enemies to attack</p>
+                <p>🚪 Find stairs to descend</p>
+                <p>❓ Press H for help</p>
+                <p>🔄 Press R to restart (when game over)</p>
+            </div>
+            
+            <div class="stats">
+                <h3>Stats</h3>
+                <div class="stat-item">
+                    <span>Attack:</span>
+                    <span id="stat-attack">5</span>
+                </div>
+                <div class="stat-item">
+                    <span>Defense:</span>
+                    <span id="stat-defense">2</span>
+                </div>
+                <div class="stat-item">
+                    <span>Enemies:</span>
+                    <span id="stat-enemies">0</span>
+                </div>
+            </div>
+            
+            <button id="new-game-btn">New Game</button>
+            <button id="help-btn">❓ Help</button>
+        </aside>
+    </div>
+    
+    <div id="game-over-screen" style="display: none;">
+        <div class="game-over-content">
+            <h2 id="game-over-title">💀 Game Over</h2>
+            <p id="game-over-stats"></p>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
